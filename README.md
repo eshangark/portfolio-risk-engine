@@ -148,3 +148,7 @@ docs/                Technical paper and market-data setup
 USD US stocks and unleveraged ETFs; long-only continuous dollar purchases, full investment, and no cash sleeve. Asset eligibility is confirmed by the user. Historical covariance is a model estimate. Annualization assumes a conventional trading-day scale and does not model all serial dependence or compounded-return behavior.
 
 Backtests omit fees, taxes, spreads, and execution. Provider dividend treatment has not been independently verified against live corporate events. IEX covers one exchange; SIP requires the relevant entitlement. Market-data display and reuse must comply with the provider's terms. No brokerage execution or investment-return guarantee is provided.
+
+---
+
+[Eshan Garkhedkar](https://eshangark.com/)
